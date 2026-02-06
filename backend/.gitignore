@@ -1,0 +1,6 @@
+.env
+node_modules/
+.dart_tool/
+build/
+*.p12
+*.js
